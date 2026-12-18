@@ -6606,5 +6606,47 @@
       "reviews": 9,
       "rating": 10
     }
+  },
+  {
+    "ts": "2026-12-19T07:32:11.320+09:00",
+    "yes24": {
+      "econ_rank": null,
+      "mkt_rank": null,
+      "ad_rank": null,
+      "web_rank": null,
+      "uxui_rank": null,
+      "design_rank": null,
+      "sales_index": 1884,
+      "reviews": 18,
+      "rating": 10
+    },
+    "aladin": {
+      "sales_point": 457,
+      "weekly_rank": 49,
+      "weekly_label": "디자인/공예",
+      "reviews": 9,
+      "rating": null,
+      "design_rank": null,
+      "brand_rank": null,
+      "econ_rank": null,
+      "mkt_rank": null,
+      "designcraft_rank": null
+    },
+    "kyobo_online": {
+      "econ_weekly": null,
+      "econ_daily": null,
+      "it_daily": null,
+      "website_cat": null,
+      "uxui_cat": null
+    },
+    "kyobo_total": {
+      "econ_weekly": null,
+      "tech_weekly": null
+    },
+    "kyobo_meta": {
+      "badge_rank": null,
+      "reviews": 9,
+      "rating": 10
+    }
   }
 ]
